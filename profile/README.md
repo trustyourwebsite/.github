@@ -32,4 +32,6 @@ Everything we publish is technical analysis. A scanner can't replace a lawyer an
 
 ---
 
+TrustYourWebsite is run by [Head Intelligence](https://headintelligence.nl/en/), a small web company in Utrecht, the Netherlands.
+
 Questions, bugs or ideas: open an issue on the relevant repo.
